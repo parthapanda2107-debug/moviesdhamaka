@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <rect width="400" height="600" fill="#151318"/>
+  <circle cx="200" cy="260" r="46" fill="none" stroke="#FF8A3D" stroke-width="3" opacity="0.7"/>
+  <path d="M182 240 L226 260 L182 280 Z" fill="#FF8A3D" opacity="0.7"/>
+  <text x="200" y="360" text-anchor="middle" fill="#F3EFE7" font-family="Georgia, serif" font-size="22" opacity="0.6">MovieDhamaka</text>
+  <text x="200" y="386" text-anchor="middle" fill="#F3EFE7" font-family="monospace" font-size="12" opacity="0.35">artwork unavailable</text>
+</svg>
